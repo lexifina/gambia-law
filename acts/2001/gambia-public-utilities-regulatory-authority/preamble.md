@@ -1,0 +1,10 @@
+# Preamble
+
+THE GAMBIA PUBLIC UTILITIES REGULATORY
+AUTHORITY ACT, 2001
+
+Arrangement of sections
+
+Section
+
+PART I – PRELIMINARY
