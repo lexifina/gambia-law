@@ -1,6 +1,6 @@
 # CONVENTION RELATING TO THE CREATION OF THE
 
-- Source: FAO (FAOLEX) (copy) (copy: Internet Archive capture 20231213041413 of https://faolex.fao.org/docs/pdf/gam15879.pdf), <https://web.archive.org/web/20231213041413id_/https://faolex.fao.org/docs/pdf/gam15879.pdf>
-- Date: 1945-06-26 (Date '26th June 1945' stated in the opening text of the instrument.)
+- Source: Hugging Face (endomorphosis/ipfs_gambia_laws) (copie) (copy: Hugging Face dataset endomorphosis/ipfs_gambia_laws (copy of https://faolex.fao.org/docs/pdf/gam15879.pdf)), <https://faolex.fao.org/docs/pdf/gam15879.pdf>
+- Date: 1978-06-30 (Extracted date from document header: 30 JUNE 1978)
 - Text layer: born-digital
-- Units: 5
+- Units: full text (no article headings found)
