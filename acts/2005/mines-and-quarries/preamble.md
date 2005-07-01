@@ -1,0 +1,11 @@
+# Preamble
+
+MINES AND QUARRIES ACT, 2005
+
+Arrangement of Sections
+
+Section
+
+CHAPTER I - MINES AND QUARRIES
+
+PART I – PRELIMINARY
