@@ -1,0 +1,2 @@
+# Schedule 2
+(Section 5 (3)) Rules of Professional Bodies to which this Act does not apply 1. This Act does not apply to those rules of the professional bodies that are specified by the Secretary of State by regulations made under section 5 (3)(c). 2. In this Schedule, "rules" means the regulations, codes of practice and statements of principle that regulate a professional service or the persons providing, or wishing to provide, a professional service.
