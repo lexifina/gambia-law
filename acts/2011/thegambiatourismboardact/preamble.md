@@ -1,0 +1,367 @@
+# Preamble
+
+THEGAMBIATOURISMBOARDACT2011
+ArrangementofSections
+PART1-PRELIMINARY PROVISIONS
+1.Shorttitle
+2.Interpretation
+PART|-ESTABLISHMENTOFTHEGAMBIATOURISM
+BOARDANDITSGOVERNINGBODY...
+3.TheGambiaT ourismBoard
+4.FunctionsandpowersoftheBoard
+5.TheGoverningbodyoftheBoard
+6.T enureofofﬁceofmembersofthegoverningbody
+7.Thefunctionsofthegoverningbody
+8.Delegationofthepowersofthegoverningbody
+9.Meetingsofthegoverningbody
+10.Disclosureofinterest
+11.Transactionofbusinesswithoutagoverningbodymeeting
+12.Protectionofmembersofthegoverningbody
+13.Allowancestomembersofthegoverningbody
+PARTII-MANAGEMENTANDSTAFFOFTHEBOARD
+14.DirectorGeneral
+15.OtherofﬁcersandemployeesoftheBoard
+16.Appointmentofinspectors
+17.Pensions
+PARTIV-FINANCIALPROVISIONS
+18.FundoftheBoard
+19.Boardmayimposelevies
+20.Estimates,accountsandaudit
+21.Annualreport
+
+22.Developmentlevy
+23.Exemptionfromtaxesandduties
+PARTV-TOURISMDEVELOPMENTFUND
+24.EstablishmentoftheT ourismDevelopmentFund
+25.CompositionoftheDevelopmentFund
+26.ApplicationoftheDevelopmentFund
+27.InvestmentofmoneysinDevelopmentFund
+PARTVI-LEGALPROCEEDINGS
+28.Noticeofaction
+29.Service
+30.Executionofjudgement
+31.Representation
+32.Indemnityofofﬁcers
+PARTVII-LICENSING
+33.Certainpremisestobelicensed
+34.Certainactivitiestobelicensed
+35.Applicationforthegrantorrenewalofalicence
+36.Displayoflicence
+37.Refusalofgrantorrenewaloflicence
+38.Falsedeclarationorrepresentation
+39.Suspension,variationandrevocationoflicences
+40.Appeals
+PARTVII-REGULATIONOFHOTELS
+41.Boardtoprovidefortheclassiﬁcationofhotels
+42.Boardtoclassifyhotels
+43Falseadvertisingandrepresentations
+44.Registertobekeptinrespectofhotel
+45.Liabilityofhotels
+sac
+
+PARTIX-TOURISMDEVELOPMENTAREAS
+46.T ourismdevelopmentareasdeﬁned
+47.Existingtourismdevelopmentareas
+48.T ermsoflease
+PARTX-MISCELLANEOUSPROVISIONS
+49.Offencesandpenalty
+50.Regulations
+51.RepealofCap32.06
+52.Savingsandtransition
+
+ISSN0796-0298
+Supplement"C"toTheGambiaGazette No.26ofllthAugust,2011
+TheGambiaT ourismBoardAct,2011
+THEGAMBIA
+NO.6OF2011
+AssentedtobyThePresident,
+this8thdayofAugust,2011
+(Ls) YAHYAA.J.J.JAMMEH
+President
+:
+ANACTtorepealTheGambiaT ourismAuthorityAct,
+andtoreplaceitwithanewentitycalledTheGambia
+T ourismBoardwhichshallberesponsibleforthe
+coordination,administrationandmarketingoftourismin
+TheGambiaandforconnectedmatters.
+{8thAugust,2011}
+ENACTEDbythePresidentandtheNationalAssembly.
+PARTI-PRELIMINARY PROVISIONS
+Shorttitle 1.ThisActmaybecitedasTheGambiaT ourismBoard
+Act,2011.
+Interpretation 2.InthisAct,unlessthecontextotherwiserequires-
+"Board"meansTheGambiaT ourismBoard;
+
+6 TheGambiaT ourismBoardAct,2011
+"casino"meansanypremises,includinggaminghouses.
+towhichmembersofthepublichaveaccessforthe
+purposeofplayingaprescribedgameofchance;
+"DirectorGeneralmeans-
+(a)thepersonforthetimebeingholdingtheofﬁce
+ofDirectorGeneraloftheBoard;or
+(b)ifthatofﬁceisvacantorthepersonholdingthe
+ofﬁceisunabletoact,thepersonforthetime
+beingcarryingoutthefunctionsoftheofﬁce;
+"governingbody'meansthebodyestablishedunder
+section5tomanagethefunctionsoftheBoard;
+"hote!"includesaguesthouse,resthouse,touristvillage,
+ﬂathotel,inn,lodginghouseorpremisesusedforthe
+FirstSchedulereception ofguests or travelers but excludesthe
+premiseslistedintheFirstScheduletothisAct.
+"licence"meansalicencegrantedunderPartVofthis
+Act;
+"MinistermeanstheMinisterresponsiblefortourism
+matters;
+"nightclub"meanspremisesopenforbusinessatnight
+andhavingabaranddiscoorotherentertainment;
+"person"includesanybodyofpersonscorporateor
+unincorporated;
+"premises"includeslandonwhichthereisnobuildingif
+suchlandisusedfortourismnpurposes;
+
+TheGambiaT ourismBoardAct,2011 7
+"published"meanspublishedinamannerlikelytobringit
+totheattentionofthoseaffected;and
+"restaurant"meanspremisesinwhichthebusinessof
+sellingfo0dorbeveragestothepubliciscarriedon;
+"touroperator"meansapersonwhocarriesonthe
+businessoforganisingtoursorexcursionstoorfromThe
+Gambiaforreward;
+"tourist"meansavisitorinTheGambiaforaperiodof
+twentyfourhoursforholiday,leisure, conference,
+religious,sports,health,businessoranysimilarpurpose;
+"T ourismDevelopmentArea"hasthemeaninggivento
+theexpressionbysection45:
+touristenterprise"meanstheenterpriseslistedinthe
+SecondScheduletothisAct;andSecondSchedule
+touristguide'meansapersonwhoisemployedto
+educatetouristsaboutthegeography,history,cultures,
+andlifeofdifferentcommunitiesinTheGambia.
+PARTII-ESTABLISHMENTOFTHEGAMBIA
+TOURISMBOARDANDITSGOVERNINGBODY
+TheGambia
+T ourism
+Board
+3.(1)ThereisestablishedbythisActabodyknownas
+TheGambiaT ourismBoard.
+(2)TheBoardisabody corporate with perpetual
+successionandacommonsealmay-
+
+TheGambiaT ourismnBoardAct,2011
+8
+sueorbesuedinitscorporatename:
+(b)enterintocontractsandacquire,hold
+(c)insofarasisp0ssibleforabodycorporate
+naturalpersonoffullageandcapacity.
+(a)
+anddisposeofproperty;and
+todoso,exercisetherights,powersandprivileg
+andincurtheliabilitiesandobligationsfa
+(3)Theapplicationofthecommonsealofthe ard
+documentshallbeauthenticatedbythesignatureofto?
+(a)theChairpersonofthegoverningbody:
+or
+(b)apersonauthorisedbytheBoardtosignon
+itsbehalf.
+(4)Adocumentbearingtheimprintofthesealofthe
+Boardshallbetakentobeproperlysealedunlessthe
+contraryisproved.
+4.(1)TheBoardisresponsiblefor-Functionsand
+powers
+oftheBoard (a)coordinatingalistakeholderactivitywithinthe
+tourismindustry;
+(b)strategicdevelopmentandgrowthoftourism;
+(c)advisingGovernmentontourismdevelopment,
+performanceandgrowth;
+(d)tourismproductdevelopment;
+
+TheGambiaT ourismBoardAct,2011
+(e)marketingTheGambiaasanattractivetourist
+destinationthroughtheuseofappropriate
+promotionalandmarketingtools;
+()ensuringthattouristfacilitiesandamenities
+areofahighinternationalstandard;
+(g)classifyhotelsaccordingtothestandardof
+facilitiesandservicessetoutinregulations;
+(h)licenseandmaitainregistersofhotels,night
+clubs,casinos,touristguides,andanyother
+tourismenterprise;
+(i)collectorensurethecollectionoffees,levies,
+androyaltiesasmaybeimp0sedbytheBoard
+withtheapprovaloftheMinister;and
+)recommendthedeclarationofT ourism
+DevelopmentAreasandensuretheir
+subsequentdevelopment.
+(2)TheBoardmayexercise
+necessary to enableitto perform its functions on
+conduciveorincidentaltotheproperdischargeofthose
+functions,andinparticularitmay-
+suchpowersasare
+establishofﬁcesandotherestablishments,both
+withinandoutsideTheGambia;
+(a)
+(b)chargeforanyserviceitprovides;
+(c)withthe permissionoftheMinister;impose
+leviesontouristsinaccordancewiththisAct;
+and
+
+10 TheGambiaT ourismBoardAct,2011
+(d)consultandseektheadviceofanyperson.
+Gambia, in thewithin or outside The
+performanceofitsfunctions.
+Thegoveming5.(1)ThereisestablishedfortheBoard,agoverning
+bodyof
+theBoard
+bodywhichshallconsistof-
+(a)aChairpersonfromtheprivatesector;
+(b)the Permanent Secretary of the Ministry
+responsiblefortourism;
+(c)theChiefExecutive OfﬁceroftheAgency
+responsibleforinvestment;
+(d)the Director General of TheGambiaCivil
+AviationAuthority;and
+(e)two persons from the private sector with
+experienceintourism;and
+()theDirectorGeneraloftheBoard.
+(3)Themembersofthegoverningbodyotherthantheex
+ofﬁciomembersshallbeappointedbythePresidentafter
+consultationwiththePublicServiceCommission.
+(4)Thegoverningbodyshallappointapersonfrom
+amongstthestaffoftheBoardtobethesecretarytothe
+governingbodywhoshall-
+(a)keepthebooksandrecordsofthemeetingsof
+theBoard;
+(b)conductcorrespondenceonbehalfoftheBoard;
+
+TheGambiaT ourismBoardAct,2011 11
+(C)preparetheagendaandrecordtheminutesof
+meetingsoftheBoard;and
+performsuchotherdutiesasmaybeassigned
+tohimorherbytheBoardorbytheDirector
+General.
+(d)
+T enureofofﬁceof
+membersofthe
+governing
+6.(1)Themembersofthegoverningbodyotherthanex
+ofﬁciomembers,shallholdofﬁceforthreeyearsandmay
+bere-appointedforoneterm.body
+(2)Apersonshallnotbeappointedamemberofthe
+governingbodyorshallceasetobeamemberifheor
+she-
+(a)isadjudgedtobeapersonofunsoundmind;
+(b)has been convicted ofanoffenceinvolving
+dishonestyorfraudandhasnotbeengranteda
+pardon;
+(c)inthe caseofaperson with professional
+qualiﬁcations,isdisqualiﬁedorsuspendedfrom
+practisinghisorherprofession,otherthanonhis
+orherownrequest.
+(3)Amemberofthegoverningbodymayresignby
+givingwrittennoticeofresignationtothePresident
+throughtheMinister.
+efunctionsofthe7.(1)Thefunctionsofthegoverningbodyareto-
+governingbody
+(a)overseethemanagementofthefunctionsofthe
+Board;
+
+12 TheGambiaT ourismBoardAct,2011
+(b)determineandreviewtheBoard'sstrategicand
+operationaldirection;
+(c)consideremergingissueswhichmaybematerial
+tothebusinessandaffairsoftheBoard;
+(d)maintainandkeepunderreview,thecapitaland
+liquiditypositionoftheBoard;
+(e)reviewandapproveproposalsfortheallocationof
+capitalandotherresourceswithintheBoard:
+(9approvejointventures,strategicpartnershipsand
+allianceswhicharerelevanttothebusinessofthe
+Board;
+(g)considerandapprovetheBoard'sproceduresfor
+reviewingandmonitoringriskandreceiveregular
+reportsthereon:
+(h)approvetheBoardsannualreport,accountsand
+othersigniﬁcantstatementsissuedtotheMinistry;
+all tourism promotional and
+marketingactivitiesbothwithinandoutsideThe
+()coordinate
+Gambia.
+()establishandmaintainappropriateaccounting
+policiesandsystemsofplanning,internalcontrol
+andinspection;and
+(k)givedirectionsastothemannerinwhichthe
+functionsoftheBoardaretobecarriedout.
+
+TheGambiaT ourismBoardAct,2011 131
+Delegationofthe8. (1)Thegoverningbodymaydelegateanyofits
+powersofthe
+govemingbody
+functionstotheDirectorGeneraltofacilitatetheefﬁcient
+administraionofthegoverningbody.
+(2)Thegoverningbodymayatanytime,revokethe
+delegationtotheDirectorGeneralofanyofitsfunctions.
+(3)Achangeinthepersonwhoisforthetimebeing
+holdingtheofﬁceofDirectorGeneral,doesnotrevoke
+anydelegationtotheDirectorGeneral.
+Meetingsofthe9. (1)Thegoverningbodyshallmeetforthedischarge
+govemingbodyofitsfunctionsatleastonceineverythreemonthsatthe
+timeandplacedeterminedbytheChairperson.
+(2)TheChairpersonshallconveneameetingofthe
+governingbodyifrequestedtodosobytheDirector
+Generaloratleastfourmembersofthegoverningbody.
+(3)Therequestforthemeetingshall-
+(a)beinwriting;
+(b)specifythebusinessforwhichthemeetingisto
+beconvened;and
+(c)besenttoeachmemberoftheGoverningbody
+notlaterthanfortyeighthoursbeforethe
+meeting.
+(5)Thequorumatameetingofthegoverningbodyis
+ﬁvemembersandshallincludeitsChairpersonorthe
+DirectorGeneral.
+
+TheGambiaT ourismBoardAct,20L
+14 (6)Thegoverningbodyshalltakedecie
+maioritvyofthevotesofitsmemberspresent
+andifthereisanequalityofvotes,theperson
+hasacastingvote.
+kedecisionsbyasimple
+voting.
+presiding
+noverningbodyatwhichheorsheispresentandifthe
+presentmustelectoneoftheirmembertopresidembers
+(7)TheChairpersonshallpresideatameetingofthe
+Chairpersonisabsentfromameeting,themembers
+(8)Theminutesofameetingofthegoverningbodyshall
+herecordedbytheSecretaryandsignedbytheperson
+whopresidedoverthemeetingafterconﬁrmationbythe
+membersofthegoverningbodypresentatthatmeeting
+(9)Thegoverningbodymayco-optapersontoactasan
+adviseratitsmeeting.
+(10)T3evalidityofanyproceedingsofthegoverning
+bodyisnotaffectedby-
+(a)avacancyinitsmembership;
+(b)adefectintheappointmentofanyofitsmembers;
+or
+(c)thefactthatapersonnotentitledtodoso,took
+partintheproceedings.
+(11)Thegoverning bodyshall determineitsown
+procedures.
+Disclosureof
+interest
+10.(1).Amemberofthegoverningbodywhohasa
+director indirect interest ina company oroth
+undertakingwithwhichthegoverningbodyproposesto
+enterintoacontractshal|-
+other
+to
+
+TheGambiaT ourismBoardAct,2011
+(a)disclosethenatureoftheinteresttothegoverning
+15.
+body;and
+(b)ifthe governing body so determines, not
+participateinanydeliberationorvoteinrespectof
+thecontract.
+(2)Amemberofthegoverningbodywhofailstocomply
+withsubsection(1)mayberemovedfromofﬁce.
