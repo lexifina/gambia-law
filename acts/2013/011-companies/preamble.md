@@ -1,0 +1,13 @@
+# Preamble
+
+Companies Act, 2013 1 
+ 
+ 
+COMPANIES ACT, 2013 
+ 
+ARRANGEMENT OF SECTIONS 
+ 
+ 
+Section 
+ 
+CHAPTER I PRELIMINARY
