@@ -1,0 +1,11 @@
+# Preamble
+
+1 
+ 
+BAN ON PLASTIC BAGS ORDER, 2015 
+ 
+ 
+ARRANGEMENT OF ORDER 
+ 
+ 
+ORDER
