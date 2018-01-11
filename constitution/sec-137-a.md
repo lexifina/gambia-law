@@ -1,5 +1,5 @@
-# 137 A. The Cadi court
-(1) There shall be a Cadi Appeals Panel which shall consist of-
+# 137A. Cadi Appeals Panel
+(1) There shall be a Cadi Appeals Panel which shall Panel 6 of 2001 consist of-
 (a) a Chairperson; and
 (b) not less than four other members.
 (2) The Panel shall be constituted by three members of the Panel.
@@ -14,4 +14,4 @@
 (ii) is professionally qualified in the Sharia;
 (b) as a member, unless the person is professionally qualified in the Sharia.
 (6) The Panel shall have jurisdiction to hear and determine appeals from judgment of the Cadi Court and from the District Tribunals where Sharia law is involved.
-(7) The Cadi Appeals Selection Committee shall prescribe rules of practice and procedure of the Panel.
+(7) The Cadi Appeals Selection Committee shall prescribe the rules of practice and procedure of the Panel.
