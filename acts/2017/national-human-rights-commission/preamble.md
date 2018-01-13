@@ -1,0 +1,11 @@
+# Preamble
+
+National Human Rights Commission Act, 2017
+
+NATIONAL HUMAN RIGHTS COMMISSION ACT, 2017
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I – PRELIMINARY
