@@ -1,0 +1,13 @@
+# Preamble
+
+National Environment Management Bill, 2025  
+1 
+ 
+ NATIONAL ENVIRONMENT MANAGEMENT BILL, 2025 
+ 
+ARRANGEMENT OF SECTIONS 
+ 
+ 
+Section 
+ 
+PART I -  PRELIMINARY PROVISIONS
