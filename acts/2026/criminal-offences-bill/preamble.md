@@ -1,0 +1,14 @@
+# Preamble
+
+Criminal Offences Bill, 2020   
+1 
+ 
+CRIMINAL OFFENCES BILL, 2020 
+ 
+ARRANGEMENT OF SECTIONS 
+ 
+Section 
+ 
+CHAPTER I - GENERAL PROVISIONS 
+ 
+PART I – PRELIMINARY
