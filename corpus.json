@@ -1,0 +1,29 @@
+{
+  "corpus": "gm/national/acts",
+  "name": "The Gambia: the Constitution and Acts of The Gambia, and subsidiary legislation, each as made, dated by its day of coming into operation",
+  "label": "The Gambia",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Source",
+      "Source-status",
+      "Kind"
+    ],
+    "time": "12:00 Africa/Banjul (UTC)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the Act or Legal Notice (\"Act No. N of YYYY\") when its number is known; else its publisher",
+  "citation": {
+    "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/sec-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(section|s\\.?) ?{n}\\b"
+  },
+  "sources": [
+    "https://assembly.gm",
+    "https://moj.gov.gm",
+    "https://www.wipo.int/wipolex",
+    "https://faolex.fao.org"
+  ]
+}
