@@ -68,3 +68,11 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - none
+
+## Runner (from 26 November 2026)
+
+Commits after the documentation commits of October/November 2026 are appended by the runner in
+scripts/gambia-law/runner (gm_fetch.py fetches, gm_parse.py reads the PDF text layers, gm_build.py
+appends one commit per version and pushes fast-forward). The October corpus, tools/ and data/
+describe the Constitution only. Held copies and the reason for each are listed by the runner in
+held.json.
