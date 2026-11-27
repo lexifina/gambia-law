@@ -18,8 +18,9 @@ trailer repeats. `In-force-basis:` says where that day comes from:
 - `gazette-publication`: the day of the Gazette issue printed on the copy ("Supplement ... to The Gambia Gazette No. N
   of <day>"). An Act comes into operation on its publication in the Gazette unless it postpones that day
   (Constitution, section 100(7));
-- `gazette-record`: the day of the Gazette issue that FAOLEX's record of the text cites ("The Gambia Gazette No. N of
-  <day>"), when the copy prints no Gazette line of its own; the same rule as `gazette-publication`;
+- `gazette-record`: the day of the Gazette issue that FAOLEX's (or, for the Constitution's 2018 consolidation, WIPO
+  Lex's) record of the text cites ("The Gambia Gazette No. N of <day>"), when the copy prints no Gazette line of its
+  own; the same rule as `gazette-publication`;
 - `secondary-record`: the entry into force recorded by WIPO Lex or FAOLEX, when the copy prints no day of its own.
 
 An Act whose commencement is left to an Order or notice that is not online, or whose copy and records give no day,
