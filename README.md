@@ -9,7 +9,7 @@ The law of The Gambia as a git history: one file per section, one commit per ver
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is The Gambia's national law, which global-law reads at `gambia/national/acts/`.
 
-**What is in it now:** the Constitution (the National Assembly's 2002 reprint, one version, not today's text), 5 Acts and 8 items of subsidiary legislation, each as made on the day it came into operation (13 of them from secondary copies, WIPO Lex and FAOLEX, where no official copy with a text layer is online). [`STRUCTURE.md`](STRUCTURE.md) gives the layout and the dating rules.
+**What is in it now:** the Constitution (the National Assembly's 2002 reprint, one version, not today's text), 8 Acts and 14 items of subsidiary legislation, each as made on the day it came into operation (20 of them from secondary copies, WIPO Lex and FAOLEX, where no official copy with a text layer is online). [`STRUCTURE.md`](STRUCTURE.md) gives the layout and the dating rules.
 
 The Constitution is in `constitution/`, one file per section: `constitution/sec-025.md` is section 25 (freedom of speech, conscience, assembly, association and movement) and `sec-012-a.md` is section 12A; sections 51 to 57, deleted in 2001, share `sec-051.md`.
 
@@ -66,7 +66,7 @@ That version is credited to the publisher, `National Assembly of The Gambia (ass
 - **Section 1 as the courts read it.** The reprint prints "Sovereign Secular Republic", which the Ministry of Justice reports the Supreme Court held unconstitutional.
 - **The Constitution as enacted in 1997.** The reprint already holds Act No. 6 of 2001 and does not give the text it deleted.
 - **Some section boundaries.** Sections 154, 179, 181, 193, 195 and 226 have no readable number in the printed margin, so their text runs on at the end of the preceding section's file; marginal notes, chapter headings and page numbers are not kept.
-- **Most Gambian law.** Most Act PDFs online are scans with no text layer, and no OCR is run, so they are not read; most Acts that do have a text layer carry no Gazette date, or leave their commencement to an Order that is not online, so they are held, not dated (303 copies held at the last build). Subsidiary legislation is thin and there is no consolidated (revised) text of any Act.
+- **Most Gambian law.** Most Act PDFs online are scans with no text layer, and no OCR is run, so they are not read; most Acts that do have a text layer carry no Gazette date, or leave their commencement to an Order that is not online, so they are held, not dated (294 copies held at the last build). Subsidiary legislation is thin and there is no consolidated (revised) text of any Act.
 
 ## Sources
 
