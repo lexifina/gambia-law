@@ -9,7 +9,7 @@ The law of The Gambia as a git history: one file per section, one commit per ver
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is The Gambia's national law, which global-law reads at `gambia/national/acts/`.
 
-**What is in it now:** the Constitution (the National Assembly's 2002 reprint, one version, not today's text), 8 Acts and 14 items of subsidiary legislation, each as made on the day it came into operation (20 of them from secondary copies, WIPO Lex and FAOLEX, where no official copy with a text layer is online). [`STRUCTURE.md`](STRUCTURE.md) gives the layout and the dating rules.
+**What is in it now:** the Constitution in two versions (the National Assembly's 2002 reprint, and the consolidation as amended to Act No. 11 of 2017, in force 11 January 2018, from the Constitute Project; it lacks Act No. 12 of 2017), 8 Acts and 14 items of subsidiary legislation, each as made on the day it came into operation (20 of them from secondary copies, WIPO Lex and FAOLEX, where no official copy with a text layer is online). [`STRUCTURE.md`](STRUCTURE.md) gives the layout and the dating rules.
 
 The Constitution is in `constitution/`, one file per section: `constitution/sec-025.md` is section 25 (freedom of speech, conscience, assembly, association and movement) and `sec-012-a.md` is section 12A; sections 51 to 57, deleted in 2001, share `sec-051.md`.
 
